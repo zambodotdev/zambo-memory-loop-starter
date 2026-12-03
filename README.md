@@ -199,8 +199,7 @@ https://zambo.dev/add/
 
 ## The facts
 
-- MCP endpoint: https://zambo.dev/mcp (153 tools, 37 on the default
-  surface, no key required).
+- MCP endpoint: https://zambo.dev/mcp (153 tools, no key required).
 - Free tier: every tool free once a day, plus 3 continue calls; one
   free wrap-up handover per day, and pickup is always free.
 - Day Pass: $0.99 for unlimited calls for 24 hours. Zambo Pass: $29 for
