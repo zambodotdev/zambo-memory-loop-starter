@@ -55,8 +55,7 @@ Optional environment variables:
 
 On first run the starter saves the server-issued caller handle to
 `.zambo-state.json` and reuses it on every later run. That handle is
-your agent's continuity identity: it keeps one daily free-call counter
-and one memory store per agent. Keep it private; it is gitignored by
+your agent's continuity identity: it keeps one trial key and one memory store per agent. Keep it private; it is gitignored by
 default and is not a payment credential.
 
 ## Pick your use case
@@ -165,8 +164,7 @@ python3 examples/swarm-scan/coordinator.py wrap
 ```
 
 Each agent keeps its own state file (`.zambo-state-<agent>.json`,
-never committed): one handle per agent is what keeps each agent's
-memory and free allowance its own. The cost of the whole pattern is
+never committed): one handle per agent is what keeps each agent's memory and trial its own. The cost of the whole pattern is
 2 counted calls per agent (the work and the memory save); pickups and
 this swarm runs inside the 72-hour free trial. When one
 agent outgrows it: a Day Pass is $0.99,
@@ -233,6 +231,4 @@ MIT, Copyright (c) 2026 Brennan Zambo. See LICENSE.
 
 The refusal itself carries that path: a refused call returns a Day Pass checkout link for your saved job, an x402 payment object, and the resume instruction. The job is saved server-side, not lost. After payment, call day_pass_status; it resumes your held job, and a refused wrap resumes as your held handover. Only repeat the refused call if it did not.
 
-## What it costs
-
-Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. When a job outgrows the free day mid work, a Day Pass makes it unlimited for 24 hours for $0.99: https://zambo.dev/day-pass/
+## What it costs Every tool runs on the 72-hour free trial, which starts after the first successful work tool, and pickup is always free. When a job outgrows the trial mid work, a Day Pass is $0.99 for 24 hours: https://zambo.dev/day-pass/
