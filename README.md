@@ -63,7 +63,7 @@ default and is not a payment credential.
 The loop is one shape; only the work step changes. Each recipe below
 is pre-built for an everyday job: a runnable file with the loop
 already wired, its standing instruction ready to paste, and its
-free-tier cost counted. Copy one file, run it, change nothing
+trial cost counted. Copy one file, run it, change nothing
 structural. Every recipe was run live before it was listed here;
 the receipts are on the use-case page:
 https://rambozambodotdev.gitlab.io/aer1-hub/the-loop-by-use-case.html
@@ -72,7 +72,7 @@ https://rambozambodotdev.gitlab.io/aer1-hub/the-loop-by-use-case.html
 
 A scheduled agent checks BTC and ETH once a day and remembers the
 baseline, so an alert means a real move against remembered numbers.
-One run: 5 calls, all covered by the free tier on a fresh network, on its first run of the day, plus the free wrap-up.
+One run: 5 calls, all covered by the 72-hour free trial.
 
 Standing instruction:
 
@@ -88,7 +88,7 @@ Standing instruction:
 
 A daily scan for public demand signals in one trade and one city,
 with the criteria remembered so a quiet day and a busy day are both
-on the record. One run: 4 calls, all covered by the free tier on a fresh network, on its first run of the day, plus the free wrap-up, and one of leadsignal's own 3 free daily scans.
+on the record. One run: 4 calls, all covered by the 72-hour free trial, plus one leadsignal scan.
 
 Standing instruction:
 
@@ -104,7 +104,7 @@ Standing instruction:
 A one-line daily brief on the assets you follow: prices checked,
 the takeaway remembered, and tomorrow's digest written against
 yesterday's line instead of repeating it. One run with two assets:
-5 calls, all covered by the free tier on a fresh network, on its first run of the day, plus the free wrap-up.
+5 calls, all covered by the 72-hour free trial.
 
 Standing instruction:
 
@@ -120,7 +120,7 @@ Standing instruction:
 Every delivery gets a written note, a remembered job reference, and
 a wrapped handover the client can open, so delivery is a link, not
 an argument. Defaults are a fictional sample, marked as a sample.
-One run: 4 calls, all covered by the free tier on a fresh network, on its first run of the day, plus the free wrap-up.
+One run: 4 calls, all covered by the 72-hour free trial.
 
 Standing instruction:
 
