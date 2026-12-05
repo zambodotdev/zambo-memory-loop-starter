@@ -6,7 +6,7 @@ every session by picking up where the last one stopped, recalls what it
 saved, does its work, remembers what matters, and wraps the session as a
 verifiable handover for the next run.
 
-No API key. No signup. Nothing to configure.
+Starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account.
 
 ## The loop
 
@@ -168,7 +168,7 @@ Each agent keeps its own state file (`.zambo-state-<agent>.json`,
 never committed): one handle per agent is what keeps each agent's
 memory and free allowance its own. The cost of the whole pattern is
 2 counted calls per agent (the work and the memory save); pickups and
-wrap-ups are free, so this swarm runs inside the free tier. When one
+this swarm runs inside the 72-hour free trial. When one
 agent outgrows it: a Day Pass is $0.99,
 unlimited for 24 hours, and the Zambo Pass is $29 for
 30 days, both one-time payments. $ZAMBO holders pay $19 for 30 days, and the Lifetime Pass is $250, one payment. The same pattern as
@@ -200,8 +200,7 @@ https://zambo.dev/add/
 ## The facts
 
 - MCP endpoint: https://zambo.dev/mcp (153 tools, no key required).
-- Free tier: every tool free once a day, plus 3 continue calls; one
-  free wrap-up handover per day, and pickup is always free.
+- Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, no card and no account. Pickup is always free.
 - Day Pass: $0.99 for unlimited calls for 24 hours. Zambo Pass: $29 for
   30 days, one payment. $ZAMBO holder Pass: $19 for 30 days. Lifetime Pass: $250, one payment.
 - Every call returns an AER-1 receipt (IETF Internet-Draft
